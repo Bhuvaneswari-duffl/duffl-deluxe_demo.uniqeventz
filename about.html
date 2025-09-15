@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head runat="server">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Uniqcart</title>
+    <meta name="description" content="">
+    <meta name="keywords" content="">
+    <meta name="google" content="notranslate" />
+ 
+    <!-- FAVICON FILES -->
+    <link href="images/favicon.png" rel="shortcut icon">
+
+    <!-- CSS FILES -->
+    <link rel="stylesheet" href="css/font-awesome.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/aos.css">
+    <link rel="stylesheet" href="css/style.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.1.0/animate.min.css">
+
+    <link rel="stylesheet" href="css/clients.css">
+    <link rel="stylesheet" href="css/about-new.css">
+    <link rel="stylesheet" type="text/css" href="css/swiper.min.css" />
+    <link rel="stylesheet" href="css/jquery.lightbox.css">
+    <link rel="stylesheet" href="css/testimonial.css">
+
+
+</head>
+
+<body>
+    <!-- Header -->
+    <div class="header">
+        <div class="col-lg-11 mx-auto">
+            <div class="row mx-0 header-group">
+                <div class="col-sm-2 col-6 logo align-self-center">
+                    <a href="index.html"><img src="images/uniqcart-reverse-logo.png"></a>
+                </div>
+                <div class="menu-list  col-sm-8 align-self-center">
+                    <ul>
+                        <li><a href="index.html" class="effect-underline">Home</a></li>
+                        <li><a href="about.html" class="effect-underline active">About</a></li>
+                        <li><a href="services.html" class="effect-underline">Services</a></li>
+                        <li><a href="gallery.html" class="effect-underline">Gallery</a></li>
+                        <li><a href="clients.html" class="effect-underline">Clients</a></li>
+                        <li><a href="contact.aspx" class="effect-underline">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-sm-2 col-6 social-icons social-media-icons align-self-center">
+                    <a href="#">
+                        <i class="fa fa-instagram"></i>
+                  </a>
+                  <a href="#">
+                     <i class="fa fa-youtube-play"></i>
+                  </a>
+                  <a href="#">
+                    <i class="fa fa-facebook"></i>
+                  </a>
+                </div>
+                <div class="col-6 mobile-openicon align-self-center">
+                    <span style="font-size:30px;cursor:pointer" onclick="openNav()"><img src="images/menu.png" style="width: 30px;margin-left: auto;
+                            display: block;"></span>
+                </div>
+                <div id="mySidenav" class="sidenav">
+                    <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+                    <a href="index.html" onclick="closeNav()">Home</a>
+                    <a href="about.html" onclick="closeNav()">About</a>
+                    <a href="services.html" onclick="closeNav()">Services</a>
+                    <a href="gallery.html" onclick="closeNav()">Gallery</a>
+                    <a href="clients.html" onclick="closeNav()">Clients</a>
+                    <a href="contact.aspx" onclick="closeNav()">Contact</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End: Header -->
+
+    <div class="section is-header about-banner-img">
+        <!-- <div class="container"> -->
+            <div class="col-lg-11 mx-auto text-align-center pb-48">
+                <h1 data-aos="fade-down" data-aos-duration="2000" data-aos-once="true" class="text-left">About</h1>
+                <!-- <img src="images/about.png" data-aos="fade-up" data-aos-duration="2000" data-aos-once="true"> -->
+            <!-- </div> -->
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="row mx-0">
+            <div class="col-lg-6 align-self-center">
+                <div class="about-inner-wrap mt-5 pt-4">
+                    <div class="section-title mb-0">
+                        <h5 class="sub-title right-line" data-aos="fade-right" data-aos-duration="1500"
+                            data-aos-once="true">Who we are</h5>
+                        <!-- <h2 class="title" data-aos="fade-right" data-aos-duration="2000" data-aos-once="true">Lorem
+                            Ipsum Dolor Sit Amet Consectetur</h2> -->
+                        <p class="content" data-aos="fade-right" data-aos-duration="3000" data-aos-once="true">Nestled at the heart of Chennai's vibrant event scene, our esteemed firm stands as a beacon of innovation and excellence in the realm of event management. With a legacy spanning year, we have honed our craft to perfection, earning the trust of clients far and wide. </p>
+                        <p class="content" data-aos="fade-right" data-aos-duration="3000" data-aos-once="true">Our dedicated team embodies a relentless passion for creating moments that transcend the ordinary, crafting bespoke experiences tailored to your every whim. From intimate gatherings to grand galas, we infuse each event with a touch of magic, seamlessly blending creativity with meticulous planning. </p>
+                        <p class="content"  data-aos="fade-right" data-aos-duration="3000" data-aos-once="true">As purveyors of unforgettable memories, we take pride in being the architects of joy, committed to surpassing your expectations at every turn. Welcome to a world where dreams take flight and celebrations know no bounds. Welcome to our world.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6 align-self-center">
+                <div class="highlights-box mt-lg-5 pt-lg-4 mt-3">
+                    <div class="row mx-0">
+                        <div class="col-sm-6 highlights-box-list" data-aos="fade-up" data-aos-duration="1000"
+                            data-aos-once="true">
+                            <h4 class="count-number"><span class="count-data">500</span>+</h4>
+                            <p>Releases</p>
+                            <img src="images/about/releases.png">
+                            <div id="borderBottom"></div>
+                        </div>
+                        <div class="col-sm-6 highlights-box-list border-lt" data-aos="fade-up" data-aos-duration="1500"
+                            data-aos-once="true">
+                            <h4 class="count-number"><span class="count-data">1000</span>+</h4>
+                            <p>Creatives</p>
+                            <img src="images/about/creative-idea.png">
+                            <div id="borderBottomR"></div>
+                        </div>
+                        <div class="col-sm-6 highlights-box-list" data-aos="fade-up" data-aos-duration="2000"
+                            data-aos-once="true">
+                            <h4 class="count-number"><span class="count-data">100</span>+</h4>
+                            <p>Websites</p>
+                            <img src="images/about/website.png">
+                        </div>
+                        <div class="col-sm-6 highlights-box-list border-lt" data-aos="fade-up" data-aos-duration="2500"
+                            data-aos-once="true">
+                            <h4 class="count-number"><span class="count-data">20</span>+</h4>
+                            <p> Years of Expertise</p>
+                            <img src="images/about/experts-opinion.png">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- Testimonials -->
+    <div class="testi-bg">
+        
+        <div class="col-lg-7 mx-auto testi-title mt-5 pt-5 mb-2">
+            <div class="row tab-btn-group">
+            <div class="col-6 tab-btn selected" data-value = "mission" >
+            <h4>Mission</h4>
+        </div>
+        <div class="col-6 tab-btn" data-value="vision">
+            <h4>Vision</h4>
+            </div>
+            <div class="line"></div>
+        </div>
+        </div>
+        <div class="col-lg-12">
+            <div class="container">
+           <div class="tabs-content py-2 blog-slider__text mb-0" id="mission">
+            <p>At Uniqcart Private Limited, we're dedicated to revolutionizing event management with our world-class solutions. Whether for families, social gatherings, or businesses, our custom-tailored experiences inspire, encourage, and elevate every occasion. With a focus on innovation and excellence, we craft bespoke solutions that resonate with your unique vision. Join us on this transformative journey as we redefine the art of celebration and create unforgettable memories.</p>
+           </div>
+           <div class="tabs-content py-2 blog-slider__text mb-0" id="vision" style="display: none;">
+            <p class="">At Uniqcart Private Limited, we envision revolutionizing the global event management industry by introducing innovative solutions at affordable costs, catering to small businesses to corporate entities alike. </p>
+            <p >Our goal is to emerge as the quintessential event planning service, offering comprehensive solutions tailored to your every need. Our dedicated team of event coordinators is passionate about guiding individuals through the process of creating and cherishing life's most significant moments, ensuring each occasion is imbued with joy and meaning. Join us as we embark on this mission to redefine event management and make your celebrations truly unforgettable.
+
+            </p>
+
+           </div>
+        </div>
+        </div>
+    </div>
+    <!-- End: Testimonials -->
+
+    <div id="disclaimerpopup" class="overlay-popup-bg">
+        <div class="popup">
+            <a class="close" id="closedisclaimer">×</a>
+            <div class="content font-weight-bold my-2">
+                <h3 class="text-center" style="font-size: 20px;">Disclaimer</h3>
+                <span class="border-underline"></span>
+                <p class="disclaimer-cont">
+                    We are committed to protecting your privacy. Any information gathered on this website enables the formation of your account and allows easy access and movement. We endeavour to comply with the laws of other countries but cannot and do not warrant always. We will do everything we reasonably can to protect your privacy rights on systems and the website controlled by us. However, we are not liable for any unauthorized or unlawful disclosures of your personal and confidential information made by third parties who are not subject to our control, for example, advertisers and websites that have links to our portal. To be noted that the information and privacy practices of our business partners, advertisers, sponsors, or other sites to which we provide hyperlinks, may be different from ours.
+
+                </p>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Footer -->
+    <footer class="py-2">
+        <div class="col-lg-12 mx-auto">
+            <div class="row mx-0">
+                <div class="col-sm-3">
+                    <p class="text-sm-left">©
+                        <script type="text/javascript">
+                            var today = new Date()
+                            var year = today.getFullYear()
+                            document.write(year)
+                        </script> Uniqcart
+                    </p>
+                </div>
+                <div class="col-sm-6 text-center">
+                    <p>
+                        <a href="about.html">About</a> &nbsp; | &nbsp;
+                        <span class="disclaimer-popup">Privacy Policy & Disclaimer</span> &nbsp; | &nbsp;
+                        <a href="contact.aspx">Contact</a>
+                    </p>
+                </div>
+                <div class="col-sm-3">
+                    <p class="text-sm-right "><a href="http://duffldigital.com/" target="_blank"
+                            style="letter-spacing: 1.5px;">Duffl Digital</a></p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- End: Footer -->
+
+ <div class="whatsappIcon">
+            <a href="https://wa.me/919363043736" class="whatsapp whiteColor" target="_blank"> <img alt="image" src="images/whatsapp.svg" ></a>
+        </div>
+
+    <!-- JS FILES -->
+    <script src="js/jquery.min.js"></script>
+    <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/aos.js"></script>
+    <script src="js/jquery.lightbox.js"></script>
+    <script type="text/javascript" src="js/swiper.min.js"></script>
+
+
+    <script>  AOS.init();</script>
+    <script>
+
+        $('.tab-btn').click(function(){
+            $('.tabs-content').fadeOut();
+            var getid = $(this).attr('data-value');
+          $('#'+getid ).fadeIn();
+          $('.tab-btn').removeClass('selected');
+          $(this).addClass('selected');
+
+        });
+        $(window).scroll(testScroll);
+        var viewed = false;
+
+
+        function isScrolledIntoView(elem) {
+            var docViewTop = $(window).scrollTop();
+            var docViewBottom = docViewTop + $(window).height();
+
+            var elemTop = $(elem).offset().top;
+            var elemBottom = elemTop + $(elem).height();
+
+            return ((elemBottom <= docViewBottom) && (elemTop >= docViewTop));
+        }
+
+        function testScroll() {
+            if (isScrolledIntoView($(".count-number")) && !viewed) {
+                viewed = true;
+                $('.count-data').each(function () {
+                    $(this).prop('Counter', 50).animate({
+                        Counter: $(this).text()
+                    }, {
+                        duration: 2000,
+                        easing: 'swing',
+                        step: function (now) {
+                            $(this).text((Math.ceil(now)));
+                        }
+                    });
+                });
+            }
+        }
+    </script>
+    <script>
+        function openNav() {
+            document.getElementById("mySidenav").style.width = "250px";
+            document.getElementById("navbar").style.display = "none";
+            document.getElementById("navbar2").style.display = "block";
+        }
+
+        function closeNav() {
+            document.getElementById("mySidenav").style.width = "0";
+            document.getElementById("navbar").style.display = "block";
+            document.getElementById("navbar2").style.display = "none";
+        }
+        $(function () {
+            $('.gallery-item-content a').lightbox();
+        });
+        $(document).ready(function () {
+            $(".disclaimer-popup").click(function () {
+                $("#disclaimerpopup").css("display", "block");
+            });
+            $("#closedisclaimer").click(function () {
+                $("#disclaimerpopup").css("display", "none");
+            });
+        });
+    </script>
+    <script>
+        var swiper = new Swiper('.blog-slider', {
+            spaceBetween: 30,
+            effect: 'fade',
+            loop: true,
+            // autoplay: true,
+            speed: 1500,
+            // mousewheel: {
+            // invert: false,
+            // },
+            mousewheelControl: false,
+            autoplay: {
+                delay: 6000,
+                disableOnInteraction: false,
+            },
+            autoHeight: true,
+            pagination: {
+                el: '.blog-slider__pagination',
+                clickable: true,
+            }
+        });
+    </script>
+</body>
+
+</html>

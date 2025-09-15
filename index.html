@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head runat="server">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Uniqcart</title>
+    <meta name="description" content="">
+    <meta name="keywords" content="">
+    <meta name="google" content="notranslate" />
+
+
+
+    <!-- FAVICON FILES -->
+    <link href="images/favicon.png" rel="shortcut icon">
+
+    <!-- CSS FILES -->
+    <link rel="stylesheet" href="css/font-awesome.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/aos.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.1.0/animate.min.css">
+
+    <link rel="stylesheet" href="css/jquery.lightbox.css">
+    <link rel="stylesheet" type="text/css" href="css/swiper.min.css" />
+    <link rel="stylesheet" href="css/testimonial.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+
+    <link href="css/ninja-slider.css" rel="stylesheet" type="text/css" />
+ <link rel="stylesheet" href="css/index.css">
+ <link rel=" stylesheet" href="css/circle-style.css">
+
+</head>
+<style>
+    body {
+        font-size: 0px;
+        /* background: #e8fcf3; */
+        background: #e8fcf361;
+    }
+
+</style>
+
+<body>
+    <!-- Header -->
+ <div class="header">
+        <div class="col-lg-11 mx-auto">
+            <div class="row mx-0 header-group" >
+                <div class="col-sm-2 col-4 logo align-self-center">
+                    <a href="index.html"><img src="images/uniqcart-reverse-logo.png" class="logo-web" ><img src="images/uniqcart logo.png" class="logo-mobile"> </a>
+                </div>
+                <div class="menu-list  col-sm-8 align-self-center">
+                    <ul>
+                        <li><a href="index.html" class="effect-underline active ">Home</a></li>
+                        <li><a href="about.html" class="effect-underline ">About</a></li>
+                        <li><a href="services.html" class="effect-underline">Services</a></li>
+                        <li><a href="gallery.html" class="effect-underline">Gallery</a></li>
+                        <li><a href="clients.html" class="effect-underline">Clients</a></li>
+                        <li><a href="contact.aspx" class="effect-underline">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-sm-2 col-6 social-icons social-media-icons align-self-center">
+                    <a href="#">
+                        <i class="fa fa-instagram"></i>
+                  </a>
+                  <a href="#">
+                     <i class="fa fa-youtube-play"></i>
+                  </a>
+                  <a href="#">
+                    <i class="fa fa-facebook"></i>
+                  </a>
+                </div>
+                <div class="col-2 mobile-openicon">
+                    <img src="images/menu.png" class="img-w" style="width: 30px;margin-left: auto;
+                            display: block;font-size:30px;cursor:pointer" onclick="openssNav()"> 
+                </div>
+                <div id="mysSidenav" class="sidenav">
+                    <a href="javascript:void(0)" class="closebtn" onclick="closessNav()">&times;</a>
+                    <a href="index.html" onclick="closeNav()">Home</a>
+                    <a href="about.html" onclick="closeNav()">About</a>
+                    <a href="services.html" onclick="closeNav()">Services</a>
+                    <a href="gallery.html" onclick="closeNav()">Gallery</a>
+                    <a href="clients.html" onclick="closeNav()">Clients</a>
+                    <a href="contact.aspx" onclick="closeNav()">Contact</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End: Header -->
+
+
+    <!-- slider -->
+    <!--start-->
+    <div class="banner-slider "  data-aos="zoom-out" data-aos-duration="1000">
+        <img src="images/uniqcart-web-banner.jpg" class="w-100 d-none d-lg-block">
+        <img src="images/uniqcart-mobile-banner.jpg" class="w-100 d-block d-lg-none">
+        <div class="caption" data-aos="slide-up">Your Event Crafting <br>
+            Partner</div>
+        
+    </div>
+    <!--end-->
+    <!-- /slider -->
+
+    <!-- End: Banner -->
+
+
+    <div class="bgcolor2">
+
+    <!-- Highlights -->
+    <div class="highlights-box col-lg-9 mx-auto">
+        <div class="row mx-0 justify-content-md-start justify-content-center">
+            <div class="col-md-3 col-6   highlights-box-list" data-aos="fade-up" data-aos-duration="1000"
+                data-aos-once="true">
+                <h4>100+</h4>
+                <p>Events</p>
+                <!-- <img src="images/about/releases.png"> -->
+            </div>
+            <div class="col-md-3 col-6 highlights-box-list" data-aos="fade-up" data-aos-duration="1500" data-aos-once="true">
+                <h4>50+</h4>
+                <p>Clients</p>
+                <!-- <img src="images/about/creative-idea.png"> -->
+            </div>
+            <div class="col-md-3  col-6   highlights-box-list" data-aos="fade-up" data-aos-duration="2000" data-aos-once="true">
+                <h4>75+</h4>
+                <p>Brand Activations</p>
+                <!-- <img src="images/about/website.png"> -->
+            </div>
+            <div class="col-md-3 col-6 highlights-box-list" data-aos="fade-up" data-aos-duration="2500" data-aos-once="true">
+                <h4>25+</h4>
+                <p>Integrated Campaigns</p>
+                <!-- <img src="images/about/experts-opinion.png"> -->
+            </div>
+            <!-- <div class="col-sm-2 highlights-box-list" data-aos="fade-up" data-aos-duration="2500" data-aos-once="true">
+                <h4>100+</h4>
+                <p> Clients</p> -->
+                <!-- <img src="images/about/clients.png"> -->
+            <!-- </div> -->
+        </div>
+    </div>
+    <!-- End: Highlights -->
+
+        <!-- About -->
+        <div class="col-lg-8 mt-5 mb-5 mx-auto about-section" id="about" data-aos="fade-up" data-aos-duration="2000"
+        data-aos-once="true">
+        
+        <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor 
+            incididunt ut labore et Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor 
+            incididunt ut labore et 
+        </p>
+    </div>
+    <!-- End: About -->
+
+    <!-- What we do -->
+    <div class="what-we-do" style="overflow-x: hidden;">
+        <!-- <div class="what_title" data-aos="fade-up" data-aos-duration="2000" data-aos-once="true">
+            <img src="images/bulb.svg">
+            <h4>WHAT WE DO</h4>
+            <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+                dolore magna aliqua ut enim ad minim veniam.
+            </p>
+        </div> -->
+        <div class="col-lg-10 mx-auto row right__block " >
+            <div class="col-lg-6 what-we-do_left" data-aos="fade-right" data-aos-duration="2000" data-aos-once="true">
+                <h4><span> MEDIA BUYING</span></h4>
+                <h6>
+                    EVENTS & EXHIBITIONS
+                </h6>
+                <p>
+                    Lorem ipsum dolor sit amet consectetur. Non amet ut proin volutpat posuere velit. Pretium egestas sed vulputate orci blandit consequat 
+                </p>
+                <a href="#" class="hvr-sweep-to-right">Read More</a>
+            </div>
+            <div class="col-lg-6 what-we-do_right" data-aos="fade-left" data-aos-duration="2000" data-aos-once="true">
+                <div class="uniq-what-we-do_iconcircle bg-orange"><img src="images/what-we-icon-1.png"></div>
+                <div class="what-we-do_imgcircle what-we-do_imgcircle_1"></div>
+            </div>
+        </div>
+        <div class="col-lg-10 mx-auto row left__block">
+            <div class="col-lg-6 what-we-do_right" data-aos="fade-right" data-aos-duration="2000" data-aos-once="true">
+                <div class="what-we-do_imgcircle ml-lg-0 mr-lg-auto what-we-do_imgcircle_2"></div>
+                <div class="uniq-what-we-do_iconcircle bg-blue"><img src="images/what-we-icon-2.png"></div>
+            </div>
+            <div class="col-lg-6 what-we-do_left" data-aos="fade-left" data-aos-duration="2000" data-aos-once="true">
+                <h4><span>CREATIVES</span></h4>
+                <h6>
+                    BRAND ACTIVATIONS
+                </h6>
+                <p>
+                    Lorem ipsum dolor sit amet consectetur. Non amet ut proin volutpat posuere velit. Pretium egestas sed vulputate orci blandit consequat 
+
+                </p>
+                <a href="#" class="hvr-sweep-to-right">Read More</a>
+            </div>
+        </div>
+        <div class="col-lg-10 mx-auto row right__block">
+            <div class="col-lg-6 what-we-do_left" data-aos="fade-right" data-aos-duration="2000" data-aos-once="true">
+                <h4><span>DIGITAL</span></h4>
+                <h6>
+                    PARTIES
+                </h6>
+                <p>
+                    Lorem ipsum dolor sit amet consectetur. Non amet ut proin volutpat posuere velit. Pretium egestas sed vulputate orci blandit consequat 
+                </p>
+                <a href="#" class="hvr-sweep-to-right">Read More</a>
+            </div>
+            <div class="col-lg-6 what-we-do_right" data-aos="fade-left" data-aos-duration="2000" data-aos-once="true">
+                <div class="uniq-what-we-do_iconcircle bg-green"><img src="images/what-we-icon-3.png"></div>
+                <div class="what-we-do_imgcircle what-we-do_imgcircle_3"></div>
+            </div>
+        </div>
+    </div>
+    <!-- End: What we do -->
+  
+</div>
+    <!-- Works -->
+    <div class="portfolio-works" >
+        <div class="portfolio-title-wr" data-aos="fade-up" data-aos-duration="2000" data-aos-once="true">
+            <img src="images/works.png">
+            <h4>Works</h4>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit. Pariatur ipsa officiis, doloremque placeat quae, hic nobis magni ratione cumque nemo voluptate veritatis.
+            </p>
+        </div>
+        <div class="container-fluid portfolio-section px-0" style="overflow-x: hidden;">
+            <div class="swiper-container serviceSlider">
+                <div class="swiper-wrapper" id="lightgalleryport1">
+                    <div class="swiper-slide serviceSliderImages" data-aos="zoom-in" data-aos-duration="200"
+                        data-aos-once="true">
+                        <div class="whiteCard">
+                            <div class="lightgallery1" id="">
+                                <!-- <span data-src="images/portfolio/1.jpg" style="width: 100%;display: block;" > -->
+                                <a href="images/portfolio/1.jpg" style="width: 100%; display: block;"
+                                    data-aos="fade-right" data-aos-duration="1500" data-aos-once="true">
+                                    <img src="images/portfolio/1-thum.jpg" class="w-100 has-shadow has-hover-animation">
+                                </a>
+                                <a href="images/portfolio/2.jpg" style="width: 100%; display: block;margin-top: 1px;"
+                                    data-aos="fade-left" data-aos-duration="1500" data-aos-once="true">
+                                    <img src="images/portfolio/2-thum.jpg" class="w-100 has-shadow has-hover-animation">
+                                </a>
+                                <!-- </span> -->
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide serviceSliderImages" data-aos="zoom-in" data-aos-duration="700"
+                        data-aos-once="true">
+                        <div class="whiteCard">
+                            <div class="lightgallery2" id="lightgalleryport2">
+                                <!-- <span data-src="images/portfolio/4.jpg" style="width: 100%;display: block;" > -->
+                                    <a href="images/portfolio/3.jpg" style="width: 100%; display: block;margin-top: 1px;"
+                                    data-aos="fade-left" data-aos-duration="1500" data-aos-once="true">
+                                    <img src="images/portfolio/3-thum.jpg" class="w-100 has-shadow has-hover-animation">
+                                </a>
+                                <a href="images/portfolio/4.jpg" style="width: 100%; display: block;"
+                                    data-aos="fade-right" data-aos-duration="1500" data-aos-once="true">
+                                    <img src="images/portfolio/4-thum.jpg" class="w-100 has-shadow has-hover-animation">
+                                </a>
+                               
+                                <!-- </span> -->
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide serviceSliderImages" data-aos="zoom-out" data-aos-duration="500"
+                        data-aos-once="true">
+                        <div class="whiteCard">
+                            <div class="lightgallery3" id="lightgalleryport3">
+                                <!-- <span data-src="images/portfolio/2.jpg" style="width: 100%;display: block;" > -->
+
+                              
+                                <a href="images/portfolio/5.jpg" style="width: 100%; display: block;margin-top: 1px;"
+                                    data-aos="fade-left" data-aos-duration="1500" data-aos-once="true">
+                                    <img src="images/portfolio/5-thum.jpg" class="w-100 has-shadow has-hover-animation">
+                                </a>
+                                <a href="images/portfolio/6.jpg" style="width: 100%; display: block;"
+                                data-aos="fade-right" data-aos-duration="1500" data-aos-once="true">
+                                <img src="images/portfolio/6-thum.jpg" class="w-100 has-shadow has-hover-animation">
+                            </a>
+                                <!-- </span> -->
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide serviceSliderImages" data-aos="zoom-in" data-aos-duration="900"
+                        data-aos-once="true">
+                        <div class="whiteCard">
+                            <div class="lightgallery4" id="lightgalleryport4">
+                                <!-- <span data-src="images/portfolio/5.jpg" style="width: 100%;display: block;" > -->
+                                <a href="images/portfolio/7.jpg" style="width: 100%; display: block;"
+                                    data-aos="fade-right" data-aos-duration="1500" data-aos-once="true">
+                                    <img src="images/portfolio/7-thum.jpg" class="w-100 has-shadow has-hover-animation">
+                                </a>
+                                <a href="images/portfolio/8.jpg" style="width: 100%; display: block;"
+                                data-aos="fade-right" data-aos-duration="1500" data-aos-once="true">
+                                <img src="images/portfolio/8-thum.jpg" class="w-100 has-shadow has-hover-animation">
+                            </a>
+                                <!-- </span> -->
+                            </div>
+                        </div>
+                    </div>
+                
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+    </div>
+    <!-- End: Works -->
+
+    <!-- Testimonials -->
+    <div class="col-lg-7 mx-auto testi-title mt-2 mb-3" style="overflow-x: hidden;">
+        <h4>Happy <img src="images/user-star.png" data-aos="flip-right" data-aos-duration="2000" data-aos-once="true">
+            Clients</h4>
+    </div>
+    <div class="col-lg-12 mb-5">
+        <div class="blog-slider client-blog d-flex flex-wrap ">
+           <div class="col-md-2 client-logo-box"><img src="images/clients-logo/alliance.png"></div>
+           <div class="col-md-2  client-logo-box"><img src="images/clients-logo/benz.png"></div>
+           <div class="col-md-2  client-logo-box"><img src="images/clients-logo/croma.png"></div>
+           <div class="col-md-2  client-logo-box"><img src="images/clients-logo/finolex.png"></div>
+           <div class="col-md-2  client-logo-box"> <img src="images/clients-logo/jsw.png"></div>
+           <div class="col-md-2  client-logo-box mahindra-logo"><img src="images/clients-logo/mahindra.png"></div>
+           <div class="col-md-2  client-logo-box"><img src="images/clients-logo/pfizer.png"></div>
+           <div class="col-md-2  client-logo-box"><img src="images/clients-logo/reliance.png"></div>
+           <div class="col-md-2  client-logo-box"><img src="images/clients-logo/spr india.png"></div>
+        </div>
+    </div>
+    <!-- End: Testimonials -->
+
+    <!-- contact -->
+    <div class="col-11 mx-auto contact-details footer-part pb-2">
+        <div class=" footer-group  ">
+            <div class="text-uppercase title">Get in Touch</div>
+            <div class="d-flex align-items-center  info-group">
+                <div>
+                    <a href="mailto:info@uniqcart.com"  class="mail-info">
+                    <img src="images/mail-icon-new.png" >
+                    <span>info@uniqeventz.com</span>
+                   </a>
+                </div>
+                <div>
+                    <div  class="phone-info">
+                    <img src="images/phone-call-new.png">
+                   <span>
+                    <a href="tel:+91 7448963736">+91 7448963736</a>
+                    <!-- &nbsp;|&nbsp;
+                    <a href="tel:99999 10000">99999 10000</a> -->
+                  </span>
+                   </div>
+                   
+                </div>
+            </div>
+            <div class="social-media-icons">
+               <a href="#" style="padding-left: 3px;padding-bottom: 1px;">
+                     <i class="fa fa-instagram"></i>
+               </a>
+               <a href="#" style="padding-left: 2px;padding-bottom: 1px;">
+                  <i class="fa fa-youtube-play"></i>
+               </a>
+               <a href="#">
+                 <i class="fa fa-facebook"></i>
+               </a>
+            </div>
+        </div>
+    </div>
+    <!-- End: contact -->
+
+    <div id="thankyou" class="overlay-popup-bg">
+        <div class="popup">
+            <a class="close" id="closethankyou">×</a>
+            <div class="content font-weight-bold my-30">
+                <h4>Enquire Now</h4>
+                <div class="contact-form-wrap">
+
+                    <div class="col-md-12" style="margin-top: 10px;">
+                        <input name="txtName" type="text" id="txtName" placeholder="Name" class="form-control"
+                            autocomplete="off">
+                        <!-- <span class="error">Enter your name</span> -->
+                    </div>
+                    <div class="col-md-12" style="margin-top: 10px;">
+                        <input name="txtMobileNo" type="text" maxlength="10" id="txtMobileNo" class="form-control"
+                            autocomplete="off" placeholder="Phone">
+                        <!-- <span class="error">Enter your phone number</span> -->
+                    </div>
+                    <div class="col-md-12" style="margin-top: 10px;">
+                        <input name="txtEmailId" type="text" id="txtEmailId" class="form-control" placeholder="Email"
+                            autocomplete="off">
+                        <!-- <span class="error">Enter your email id</span> -->
+                    </div>
+                    <div class="col-md-12" style="margin-top: 10px;">
+                        <textarea class="form-control" placeholder="Message"></textarea>
+                    </div>
+
+
+                    <div class="col-md-12" style="margin-top: 10px">
+                        <div class="form-group">
+                            <div class="col-md-12 px-0">
+                                <label class=" text-left text-dark w-100 px-0" style="position: unset;font-weight: 100;
+                                        font-size: 14px;">Please verify the captcha below <span
+                                        class="req">*</span></label>
+                                <div class="col-md-12 text-left d-flex px-0">
+                                    <span class="captcha-border">
+                                        <span id="enquiry_lblEnQue1" style="color:Black;margin-right: 5px;">8</span>
+                                        <span id="enquiry_Label1" style="color:Black;margin-left: 5px;">+</span>
+                                        &nbsp;&nbsp;<span id="enquiry_lblEnQue2"
+                                            style="color:Black;margin-right: 5px;">4</span>
+                                    </span>
+                                    <input type="hidden" name="enquiry$hdnEAns" id="hdnEAns" value="12" tabindex="0">
+                                    <span class="mt-auto">=</span>
+                                    <input name="enquiry$txtEnAnswer" class="form-control ml-3" type="text"
+                                        id="enquiry_txtEnAnswer" autocomplete="off" style="width: 55px; text-align: center;border-bottom: 1px solid #dae4e8; border-top: none;
+                                                        border-left: none;
+                                                        border-right: none;height: 35px;padding: 0;" tabindex="0">
+
+                                </div>
+                                <span class="error" style="display: block;"><span id="enquiry_RequiredFieldValidator2"
+                                        style="color:Red;display:none;">Please enter verification answer</span></span>
+
+                                <!-- <span class="error">Enter your verification code</span>  -->
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-12 enquire-submit">
+                        <input type="submit" name="btnSubmit" class="btn btnSubmit" value="Submit" id="btnSubmit">
+                        <input type="button" class="btn mx-auto mb-4" id="bWait" value="Please wait ..."
+                            disabled="disabled" style="display:none">
+
+                    </div>
+
+                    <div></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="thankyoupopup" class="overlay-popup-bg">
+        <div class="popup">
+            <a class="close" id="closethankyoupopup">×</a>
+            <div class="content font-weight-bold my-4">
+                <h3 class="text-center" style="font-size: 20px;">Thankyou for submitting form!</h3>
+            </div>
+        </div>
+    </div>
+
+    <div id="disclaimerpopup" class="overlay-popup-bg">
+        <div class="popup">
+            <a class="close" id="closedisclaimer">×</a>
+            <div class="content font-weight-bold my-2">
+                <h3 class="text-center" style="font-size: 20px;">Disclaimer</h3>
+                <span class="border-underline"></span>
+                <p class="disclaimer-cont">
+                    We are committed to protecting your privacy. Any information gathered on this website enables the formation of your account and allows easy access and movement. We endeavour to comply with the laws of other countries but cannot and do not warrant always. We will do everything we reasonably can to protect your privacy rights on systems and the website controlled by us. However, we are not liable for any unauthorized or unlawful disclosures of your personal and confidential information made by third parties who are not subject to our control, for example, advertisers and websites that have links to our portal. To be noted that the information and privacy practices of our business partners, advertisers, sponsors, or other sites to which we provide hyperlinks, may be different from ours.
+                </p>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Footer -->
+    <footer class=" mt-lg-5 mt-4">
+        <div class="col-lg-12 mx-auto">
+            <div class="row mx-0">
+                <div class="col-sm-3">
+                    <p class="text-sm-left">©
+                        <script type="text/javascript">
+                            var today = new Date()
+                            var year = today.getFullYear()
+                            document.write(year)
+                        </script> Uniqcart
+                    </p>
+                </div>
+                <div class="col-sm-6 text-center">
+                    <p>
+                        <a href="about.html">About</a> &nbsp; | &nbsp;
+                        <span class="disclaimer-popup">Privacy Policy & Disclaimer</span> &nbsp; | &nbsp;
+                        <a href="contact.html">Contact</a>
+                    </p>
+                </div>
+                <div class="col-sm-3">
+                    <p class="text-sm-right "><a href="http://duffldigital.com/" target="_blank"
+                            style="letter-spacing: 1.5px;">Duffl Digital</a></p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- End: Footer -->
+    <div class="whatsappIcon">
+        <a href="https://wa.me/919363043736" class="whatsapp whiteColor" target="_blank"> <img alt="image" src="images/whatsapp.svg"></a>
+    </div>
+
+    <!-- JS FILES -->
+    <script src="js/jquery.min.js"></script>
+    <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/aos.js"></script>
+    <script type="text/javascript" src="js/swiper.min.js"></script>
+    <script src="js/jquery.lightbox.js"></script>
+    <script src="js/ninja-slider.js" type="text/javascript"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+
+
+
+    <script>  AOS.init();</script>
+    <script>
+           function openssNav() {
+            document.getElementById("mysSidenav").style.width = "250px";  
+        }
+
+        function closessNav() {
+            document.getElementById("mysSidenav").style.width = "0"; 
+        }
+
+        $(document).ready(function () {
+            $(".successPopup").click(function () {
+                $("#thankyou").css("display", "block");
+            });
+            $("#closethankyou").click(function () {
+                $("#thankyou").css("display", "none");
+            });
+            $(".btnSubmit").click(function () {
+                $("#thankyoupopup").css("display", "block");
+            });
+            $("#closethankyoupopup").click(function () {
+                $("#thankyoupopup").css("display", "none");
+                $("#thankyou").css("display", "none");
+            });
+            $(".disclaimer-popup").click(function () {
+                $("#disclaimerpopup").css("display", "block");
+            });
+            $("#closedisclaimer").click(function () {
+                $("#disclaimerpopup").css("display", "none");
+            });
+        });
+    </script>
+    <script>
+        var swiper = new Swiper('.serviceSlider', {
+            slidesPerView: 4,
+            // slidesPerColumn: 2,
+            spaceBetween: 0,
+            slidesPerGroup: 4,
+            speed: 1500,
+            loop: true,
+            autoplay: false,
+            pagination: {
+                el: '.swiper-pagination',
+                clickable: true,
+            },
+            //  autoplay: {
+            //      delay: 6000,
+            //      disableOnInteraction: false,
+            //  },
+            breakpoints: {
+                640: {
+                    slidesPerView: 1,
+                    slidesPerGroup: 1,
+                    //                        slidesPerColumn: 2,
+                    //                        spaceBetween: 20,
+                },
+                // 768: {
+                //     slidesPerView: 2,
+                //     slidesPerGroup: 2,
+                //     spaceBetween: 40,
+                // },
+                // 1024: {
+                //     slidesPerView: 2,
+                //     slidesPerGroup: 2,
+                //     spaceBetween: 50,
+                // }
+            }
+
+        });
+
+        $(function () {
+            $('#lightgalleryport1 a').lightbox();
+        });
+    </script>
+    <script>
+        $(function () {
+            // Owl Carousel
+            var owl = $(".owl-carousel");
+            owl.owlCarousel({
+                items: 4,
+                loop: true,
+                // nav: true,
+                autoplay: true,
+                autoplayTimeout: 3000,
+                smartSpeed: 1500,
+                animateOut: "fadeOut",
+                animateIn: "fadeIn",
+                responsiveClass: true,
+                responsive: {
+                    0: {
+                        items: 1,
+                    },
+                    600: {
+                        items: 3,
+                    },
+                    1000: {
+                        items: 4,
+                    }
+                }
+            });
+        });
+
+ 
+    </script>
+    
+</body>
+
+</html>

@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head runat="server">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Uniqcart</title>
+    <meta name="description" content="">
+    <meta name="keywords" content="">
+    <meta name="google" content="notranslate" />
+
+    <!-- SOCIAL MEDIA META -->
+    <!-- <meta property="og:description" content="Adsense">
+    <meta property="og:image" content="">
+    <meta property="og:site_name" content="Adsense">
+    <meta property="og:title" content="Adsense">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content=""> -->
+
+    <!-- TWITTER META -->
+    <!-- <meta name="twitter:card" content="summary">
+    <meta name="twitter:site" content="@Adsense">
+    <meta name="twitter:creator" content="@Adsense">
+    <meta name="twitter:title" content="Adsense">
+    <meta name="twitter:description" content="Adsense">
+    <meta name="twitter:image" content=""> -->
+
+    <!-- FAVICON FILES -->
+    <link href="images/favicon.png" rel="shortcut icon">
+
+    <!-- CSS FILES -->
+    <link rel="stylesheet" href="css/font-awesome.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/aos.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.1.0/animate.min.css">
+
+    <link rel="stylesheet" href="css/clients.css">
+    <link rel="stylesheet" href="css/services.css">
+    <link rel="stylesheet" type="text/css" href="css/swiper.min.css" />
+    <link rel="stylesheet" href="css/jquery.lightbox.css">
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-KBRNM3S7PC"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'G-KBRNM3S7PC');
+    </script>
+</head>
+<style>
+    .section.is-header img {
+        width: 130px;
+    }
+
+    @media (max-width: 600px) {
+        .section.is-header img {
+            width: 75px;
+        }
+    }
+
+    .about-inner-wrap h5 {
+        font-size: 24px !important;
+    }
+
+    .imgbox img {
+        border-radius: 10px;
+    }
+
+    .imgbox {
+        box-shadow: 0 0 7px 1px #1313136b;
+        border-radius: 10px;
+    }
+</style>
+
+<body>
+    <!-- Header -->
+    <div class="header">
+        <div class="col-lg-11 mx-auto">
+            <div class="row mx-0 header-group">
+                <div class="col-sm-2 col-6 logo align-self-center">
+                    <a href="index.html"><img src="images/uniqcart-reverse-logo.png"></a>
+                </div>
+                <div class="menu-list  col-sm-8 align-self-center">
+                    <ul>
+                        <li><a href="index.html" class="effect-underline ">Home</a></li>
+                        <li><a href="about.html" class="effect-underline ">About</a></li>
+                        <li><a href="services.html" class="effect-underline active">Services</a></li>
+                        <li><a href="gallery.html" class="effect-underline">Gallery</a></li>
+                        <li><a href="clients.html" class="effect-underline">Clients</a></li>
+                        <li><a href="contact.aspx" class="effect-underline">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-sm-2 col-6 social-icons social-media-icons align-self-center">
+                    <a href="#">
+                        <i class="fa fa-instagram"></i>
+                    </a>
+                    <a href="#">
+                        <i class="fa fa-youtube-play"></i>
+                    </a>
+                    <a href="#">
+                        <i class="fa fa-facebook"></i>
+                    </a>
+                </div>
+                <div class="col-6 align-self-center mobile-openicon">
+                    <span style="font-size:30px;cursor:pointer" onclick="openNav()"><img src="images/menu.png" style="width: 30px;margin-left: auto;
+                            display: block;"></span>
+                </div>
+                <div id="mySidenav" class="sidenav">
+                    <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+                    <a href="index.html" onclick="closeNav()">Home</a>
+                    <a href="about.html" onclick="closeNav()">About</a>
+                    <a href="services.html" onclick="closeNav()">Services</a>
+                    <a href="gallery.html" onclick="closeNav()">Gallery</a>
+                    <a href="clients.html" onclick="closeNav()">Clients</a>
+                    <a href="contact.aspx" onclick="closeNav()">Contact</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End: Header -->
+
+    <div class="section is-header services-banner-img">
+        <div class="col-lg-11 mx-auto text-align-center pb-48">
+            <h1 data-aos="fade-down" data-aos-duration="2000" data-aos-once="true" class="text-left">Services</h1>
+            <!-- <img src="images/About-icon.png" data-aos="fade-up" data-aos-duration="2000" data-aos-once="true" class="d-none"> -->
+            <!--   <div class="tags-links">
+                  <a href="#corporate_events">Corporate Events</a>
+                  <span>|</span>
+                  <a href="#social_events">Social Events</a>
+                  <span>|</span>
+                  <a href="#brand_activation">Brand Activation</a>
+                  <span>|</span>
+                  <a href="#exhibitions">Exhibitions</a>
+                  <span>|</span>
+                  <a href="#sports&csr_events">Sports & CSR Events</a>
+                  <span>|</span>
+                  <a href="#wedding_events">Wedding</a>
+                  <span>|</span>
+                  <a href="#birthday_party">Birthday Parties </a>
+                  <span>|</span>
+                  <a href="#private_parties">Private Parties</a>
+                 
+                </div> -->
+        </div>
+    </div>
+    <div class="w-100" style="overflow-x: hidden;">
+        <!-- ---------------- 1 ------------------ -->
+        <div class="service-section col-lg-10 col-sm-11 col-11 row mx-auto px-0" id="corporate_events">
+            <div class="col-lg-6 align-self-center section-title">
+                <div class="about-inner-wrap">
+                    <!-- <span class="badge mb-2" data-aos="fade-right" data-aos-duration="1500" data-aos-once="true">Media
+                    Buying</span> -->
+                    <h5 class="sub-title right-line mb-0" data-aos="fade-right" data-aos-duration="1500"
+                        data-aos-once="true">Corporate Events</h5>
+                    <div class="section-title mb-0">
+                        <!-- <h2 class="title text-uppercase" data-aos="fade-right" data-aos-duration="2000" data-aos-once="true">
+                        Lorem ipsum dolor sit amet consectetur
+                    </h2> -->
+                        <p class="content " data-aos="fade-right" data-aos-duration="3000" data-aos-once="true">
+                            Elevate your corporate image with our meticulously curated events. From dynamic conferences
+                            to elegant galas, we tailor each occasion to reflect your company's ethos and goals. Our
+                            experienced team ensures seamless execution, leaving you free to network, inspire, and make
+                            meaningful connections that drive business success.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6 align-self-center">
+                <div class="clients-section  imgbox" data-aos="fade-left" data-aos-duration="2000" data-aos-once="true">
+                    <img src="./images/services/CorporateEvents.jpg" style="width: 100%;">
+                </div>
+            </div>
+        </div>
+
+        <!-- ------------------------ 2 ------------------------ -->
+        <div class="service-section col-lg-10 col-sm-11 col-11 row mx-auto px-0 mt-0" id="social_events">
+            <div class="col-lg-6 align-self-center order-lg-1 order-2">
+                <div class="clients-section  imgbox" data-aos="fade-right" data-aos-duration="2000"
+                    data-aos-once="true">
+                    <img src="./images/services/SocialEvents.jpg" style="width: 100%;">
+
+                </div>
+            </div>
+            <div class="col-lg-6 align-self-center section-title order-lg-2 order-1">
+                <div class="about-inner-wrap">
+                    <!-- <div>
+                    <span class="badge mb-2" data-aos="fade-left" data-aos-duration="1500"
+                        data-aos-once="true">CREATIVES</span>
+                </div> -->
+                    <h5 class="sub-title right-line mb-0" data-aos="fade-left" data-aos-duration="1500"
+                        data-aos-once="true">Social Events</h5>
+                    <div class="section-title mb-0">
+                        <!-- <h2 class="title text-uppercase" data-aos="fade-left" data-aos-duration="2000" data-aos-once="true"> Lorem ipsum dolor sit</h2> -->
+                        <p class="content" data-aos="fade-left" data-aos-duration="3000" data-aos-once="true">Experience
+                            the magic of unforgettable social gatherings with our expert event planning services.
+                            Whether it's a glamorous wedding, a chic cocktail party, or a milestone celebration, we
+                            bring your vision to life with style and sophistication. Let us create moments that you and
+                            your guests will cherish forever. </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- ------------------------ 3 ------------------------ -->
+        <div class="service-section col-lg-10 col-sm-11 col-11 row mx-auto px-0 mt-0" id="brand_activation">
+            <div class="col-lg-6 align-self-center section-title">
+                <div class="about-inner-wrap">
+                    <!-- <div>
+                    <span class="badge mb-2" data-aos="fade-right" data-aos-duration="1500"
+                        data-aos-once="true">Digital</span>
+                </div> -->
+                    <h5 class="sub-title right-line mb-0 " data-aos="fade-right" data-aos-duration="1500"
+                        data-aos-once="true">Brand Activation</h5>
+                    <div class="section-title mb-0">
+                        <!-- <h2 class="title text-uppercase" data-aos="fade-right" data-aos-duration="2000"
+                            data-aos-once="true">consectetur adipisicing eli</h2> -->
+                        <p class="content" data-aos="fade-right" data-aos-duration="3000" data-aos-once="true">
+                            Experience the power of brand activation with our innovative services. From captivating
+                            experiential
+                            marketing campaigns to immersive product launches,
+                            we specialize in creating memorable brand experiences that resonate with your audience.
+                            Let us ignite your brand's potential and leave a lasting impression on your customers.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6 align-self-center">
+                <div class="clients-section  imgbox" data-aos="fade-left" data-aos-duration="2000" data-aos-once="true">
+                    <img src="./images/services/BrandActivation.jpg" style="width: 100%;">
+                </div>
+            </div>
+        </div>
+        <!-- --------------------------  4  ----------------------- -->
+        <div class="service-section col-lg-10 col-sm-11 col-11 row mx-auto px-0 mt-0" id="exhibitions">
+            <div class="col-lg-6 align-self-center order-lg-1 order-2">
+                <div class="clients-section  imgbox" data-aos="fade-right" data-aos-duration="2000"
+                    data-aos-once="true">
+                    <img src="./images/services/Exhibitions.jpg" style="width: 100%;">
+                </div>
+            </div>
+            <div class="col-lg-6 align-self-center section-title order-lg-2 order-1">
+                <div class="about-inner-wrap">
+                    <!-- <div>
+                    <span class="badge mb-2" data-aos="fade-left" data-aos-duration="1500"
+                        data-aos-once="true">CREATIVES</span>
+                </div> -->
+                    <h5 class="sub-title right-line mb-0" data-aos="fade-left" data-aos-duration="1500"
+                        data-aos-once="true">Exhibitions</h5>
+                    <div class="section-title mb-0">
+                        <!-- <h2 class="title text-uppercase" data-aos="fade-left" data-aos-duration="2000" data-aos-once="true"> Lorem ipsum dolor sit</h2> -->
+                        <p class="content" data-aos="fade-left" data-aos-duration="3000" data-aos-once="true">Embark on
+                            a journey of innovation and inspiration at our captivating exhibitions. Immerse yourself in
+                            a world of creativity and discovery as we showcase the latest trends and cutting-edge
+                            innovations. From industry showcases to cultural exhibitions, we bring together visionaries
+                            and thought leaders to ignite change and spark imagination.Dive deep into captivating
+                            displays that blend artistry with technology, offering an immersive experience for all. </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- ------------------------ 5 ------------------------ -->
+        <div class="service-section col-lg-10 col-sm-11 col-11 row mx-auto px-0 mt-0" id="sports&csr_events">
+            <div class="col-lg-6 align-self-center section-title">
+                <div class="about-inner-wrap">
+                    <!-- <div>
+                        <span class="badge mb-2" data-aos="fade-right" data-aos-duration="1500"
+                            data-aos-once="true">Digital</span>
+                    </div> -->
+                    <h5 class="sub-title right-line mb-0 " data-aos="fade-right" data-aos-duration="1500"
+                        data-aos-once="true">Sports & CSR Events</h5>
+                    <div class="section-title mb-0">
+                        <!-- <h2 class="title text-uppercase" data-aos="fade-right" data-aos-duration="2000" data-aos-once="true">Lorem ipsum dolor sit amet</h2> -->
+                        <p class="content" data-aos="fade-right" data-aos-duration="3000" data-aos-once="true"> 
+                            From thrilling matches to community outreach, these events unite individuals in the pursuit of 
+                            both athletic prowess and social impact. 
+                            Together, we play for a brighter tomorrow, scoring victories for both body and soul.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6 align-self-center">
+                <div class="clients-section  imgbox" data-aos="fade-left" data-aos-duration="2000" data-aos-once="true">
+                    <img src="./images/services/Sports-CSR.jpg" style="width: 100%;">
+                </div>
+            </div>
+        </div>
+
+        <!-- ------------------------------------- 6 --------------------------------- -->
+
+        <div class="service-section col-lg-10 col-sm-11 col-11 row mx-auto px-0 mt-0" id="wedding_events">
+            <div class="col-lg-6 align-self-center order-lg-1 order-2">
+                <div class="clients-section  imgbox" data-aos="fade-right" data-aos-duration="2000"
+                    data-aos-once="true">
+                    <img src="./images/services/Wedding.jpg" style="width: 100%;">
+                </div>
+            </div>
+            <div class="col-lg-6 align-self-center section-title order-lg-2 order-1">
+                <div class="about-inner-wrap">
+                    <!-- <div>
+                        <span class="badge mb-2" data-aos="fade-left" data-aos-duration="1500"
+                            data-aos-once="true">CREATIVES</span>
+                    </div> -->
+                    <h5 class="sub-title right-line mb-0" data-aos="fade-left" data-aos-duration="1500"
+                        data-aos-once="true">Wedding</h5>
+                    <div class="section-title mb-0">
+                        <!-- <h2 class="title text-uppercase" data-aos="fade-left" data-aos-duration="2000" data-aos-once="true"> Lorem ipsum dolor sit</h2> -->
+                        <p class="content" data-aos="fade-left" data-aos-duration="3000" data-aos-once="true">
+                            Celebrate love's timeless journey with our enchanting weddings.
+                            From the grandeur of majestic ballrooms to the intimacy of sun-kissed gardens,
+                            we craft bespoke experiences tailored to your dreams. Every detail, from elegant décor to
+                            exquisite cuisine,
+                            is orchestrated with passion and precision,
+                            ensuring a day of pure magic and cherished memories.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- --------------------------------------- 7 ------------------------------ -->
+        <div class="service-section col-lg-10 col-sm-11 col-11 row mx-auto px-0" id="birthday_party">
+            <div class="col-lg-6 align-self-center section-title">
+                <div class="about-inner-wrap">
+                    <!-- <span class="badge mb-2" data-aos="fade-right" data-aos-duration="1500" data-aos-once="true">Media
+                            Buying</span> -->
+                    <h5 class="sub-title right-line mb-0" data-aos="fade-right" data-aos-duration="1500"
+                        data-aos-once="true">Birthday Parties </h5>
+                    <div class="section-title mb-0">
+                        <!-- <h2 class="title text-uppercase" data-aos="fade-right" data-aos-duration="2000" data-aos-once="true">
+                                Lorem ipsum dolor sit amet consectetur
+                            </h2> -->
+                        <p class="content mb-0" data-aos="fade-right" data-aos-duration="3000" data-aos-once="true">
+                            Transform ordinary birthdays into extraordinary experiences with our bespoke
+                            birthday party planning services. From whimsical themes to dazzling décor and entertainment,
+                            we bring your vision to life, ensuring every moment is filled with joy and laughter.
+                            Let us create memories that will last a lifetime for you and your loved ones.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6 pt-lg-0 pt-4">
+                <div class="clients-section  imgbox" data-aos="fade-left" data-aos-duration="2000" data-aos-once="true">
+                    <img src="./images/services/Birthday.jpg" style="width: 100%;">
+                </div>
+            </div>
+        </div>
+
+        <!-- -------------------  8 ------------------------- -->
+        <div class="service-section col-lg-10 col-sm-11 col-11 row mx-auto px-0 mt-0" id="private_parties">
+            <div class="col-lg-6 align-self-center order-lg-1 order-2">
+                <div class="clients-section  imgbox" data-aos="fade-right" data-aos-duration="2000"
+                    data-aos-once="true">
+                    <img src="./images/services/PrivateParties.jpg" style="width: 100%;">
+                </div>
+            </div>
+            <div class="col-lg-6 align-self-center section-title order-lg-2 order-1">
+                <div class="about-inner-wrap">
+                    <!-- <div>
+                            <span class="badge mb-2" data-aos="fade-left" data-aos-duration="1500"
+                                data-aos-once="true">CREATIVES</span>
+                        </div> -->
+                    <h5 class="sub-title right-line mb-0" data-aos="fade-left" data-aos-duration="1500"
+                        data-aos-once="true">Private Parties</h5>
+                    <div class="section-title mb-0">
+                        <!-- <h2 class="title text-uppercase" data-aos="fade-left" data-aos-duration="2000" data-aos-once="true"> Lorem ipsum dolor sit</h2> -->
+                        <p class="content" data-aos="fade-left" data-aos-duration="3000" data-aos-once="true">Escape
+                            into an exclusive realm of celebration with a private party, where laughter echoes and
+                            memories are born. Surrounded by cherished company, indulge in the warmth of intimate
+                            conversations and the thrill of shared moments.
+                            Each gathering is a unique tapestry of joy, woven with the threads of friendship and love.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <div id="disclaimerpopup" class="overlay-popup-bg">
+        <div class="popup">
+            <a class="close" id="closedisclaimer">×</a>
+            <div class="content font-weight-bold my-2">
+                <h3 class="text-center" style="font-size: 20px;">Disclaimer</h3>
+                <span class="border-underline"></span>
+                <p class="disclaimer-cont">
+                    We are committed to protecting your privacy. Any information gathered on this website enables the
+                    formation of your account and allows easy access and movement. We endeavour to comply with the laws
+                    of other countries but cannot and do not warrant always. We will do everything we reasonably can to
+                    protect your privacy rights on systems and the website controlled by us. However, we are not liable
+                    for any unauthorized or unlawful disclosures of your personal and confidential information made by
+                    third parties who are not subject to our control, for example, advertisers and websites that have
+                    links to our portal. To be noted that the information and privacy practices of our business
+                    partners, advertisers, sponsors, or other sites to which we provide hyperlinks, may be different
+                    from ours.
+
+                </p>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Footer -->
+    <footer class="py-2">
+        <div class="col-lg-12 mx-auto">
+            <div class="row mx-0">
+                <div class="col-sm-3">
+                    <p class="text-sm-left">©
+                        <script type="text/javascript">
+                            var today = new Date()
+                            var year = today.getFullYear()
+                            document.write(year)
+                        </script> Uniqcart
+                    </p>
+                </div>
+                <div class="col-sm-6 text-center">
+                    <p>
+                        <a href="about.html">About</a> &nbsp; | &nbsp;
+                        <span class="disclaimer-popup">Privacy Policy & Disclaimer</span> &nbsp; | &nbsp;
+                        <a href="contact.aspx  ">Contact</a>
+                    </p>
+                </div>
+                <div class="col-sm-3">
+                    <p class="text-sm-right "><a href="http://duffldigital.com/" target="_blank"
+                            style="letter-spacing: 1.5px;">Duffl Digital</a></p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- End: Footer -->
+
+<div class="whatsappIcon">
+            <a href="https://wa.me/919363043736" class="whatsapp whiteColor" target="_blank"> <img alt="image" src="images/whatsapp.svg" ></a>
+        </div>
+    <!-- JS FILES -->
+    <script src="js/jquery.min.js"></script>
+    <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/aos.js"></script>
+    <script src="js/jquery.lightbox.js"></script>
+    <script type="text/javascript" src="js/swiper.min.js"></script>
+
+
+    <script>  AOS.init();</script>
+
+    <script>
+        function openNav() {
+            document.getElementById("mySidenav").style.width = "250px";
+            document.getElementById("navbar").style.display = "none";
+            document.getElementById("navbar2").style.display = "block";
+        }
+
+        function closeNav() {
+            document.getElementById("mySidenav").style.width = "0";
+            document.getElementById("navbar").style.display = "block";
+            document.getElementById("navbar2").style.display = "none";
+        }
+        $(function () {
+            $('.gallery-item-content a').lightbox();
+        });
+        $(document).ready(function () {
+            $(".disclaimer-popup").click(function () {
+                $("#disclaimerpopup").css("display", "block");
+            });
+            $("#closedisclaimer").click(function () {
+                $("#disclaimerpopup").css("display", "none");
+            });
+        });
+    </script>
+    <script>
+        var swiper = new Swiper('.client-logos', {
+            slidesPerView: 3,
+            slidesPerColumn: 2,
+            spaceBetween: 25,
+            slidesPerGroup: 3,
+            //   effect: 'fade',
+            //   loop: true,
+            //   loopFillGroupWithBlank: true,
+            pagination: {
+                el: '.swiper-pagination',
+                clickable: true,
+            },
+            autoplay: {
+                delay: 3000,
+                disableOnInteraction: true,
+            },
+            breakpoints: {
+                640: {
+                    slidesPerView: 1,
+                    slidesPerGroup: 1,
+                    spaceBetween: 35,
+                },
+
+            }
+        });
+    </script>
+</body>
+
+</html>
